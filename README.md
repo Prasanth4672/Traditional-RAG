@@ -1,3 +1,3 @@
 # Traditional-RAG
 
-Initial commit.
+Rag with vectors
