@@ -1,3 +1,51 @@
 .venv/
 msmarco/
 .env/
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example          # allow example/template env files
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+*.so
+
+# ── uv ────────────────────────────────────────────────────────────────────────
+.uv/
+uv.lock
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Model & data artifacts ────────────────────────────────────────────────────
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+models/
+weights/
+
+# ── Project outputs ───────────────────────────────────────────────────────────
+output/
+outputs/
+results/
+logs/
+*.log
+artifacts/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
